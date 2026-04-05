@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Expo / React Native
+.expo/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Android generated (rebuilt via `npx expo prebuild`)
+jarvis-chat/android/
+
+# iOS generated
+jarvis-chat/ios/
+
+# Build outputs
+jarvis-chat/android/app/build/
+*.apk
+*.aab
+
+# Environment variables — NEVER commit these
+.env
+.env.local
+.env.production
+jarvis-chat/.env
+jarvis-chat/.env.local
+
+# Sensitive scratch files
+asdasd.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Misc
+.windsurf/

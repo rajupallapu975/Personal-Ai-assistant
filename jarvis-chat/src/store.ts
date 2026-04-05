@@ -1,4 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { updateWidgetTodos, updateWidgetExpenses } from './widgets';
 
 // ─── Types ───────────────────────────────────────────────────────────
 export interface Todo {
@@ -48,6 +49,7 @@ export async function getTodos(): Promise<Todo[]> {
 
 export async function saveTodos(todos: Todo[]): Promise<void> {
   await AsyncStorage.setItem(KEYS.todos, JSON.stringify(todos));
+  updateWidgetTodos(JSON.stringify(todos));
 }
 
 export async function addTodo(
@@ -127,6 +129,7 @@ export async function getExpenses(): Promise<Expense[]> {
 
 export async function saveExpenses(expenses: Expense[]): Promise<void> {
   await AsyncStorage.setItem(KEYS.expenses, JSON.stringify(expenses));
+  updateWidgetExpenses(JSON.stringify(expenses));
 }
 
 export async function addExpense(

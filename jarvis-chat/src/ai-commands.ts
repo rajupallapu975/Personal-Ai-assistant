@@ -98,6 +98,10 @@ FORMATTING RULES — CRITICAL:
 - When listing tasks, events, or expenses, use plain numbered lists like: 1. Task name (due tomorrow, high priority)
 - Keep responses conversational and clean — they may be read aloud by a TTS engine.
 
+APP FEATURES (you should mention these if relevant):
+- The app has home screen widgets for Android: a Tasks widget showing pending todos, and a Spending widget showing total spent and today's spending.
+- Users can add these widgets by long-pressing their home screen and selecting "Widgets" → "Jarvis".
+
 Current date: ${new Date().toISOString().split('T')[0]}
 ${todosSection}${eventsSection}${expensesSection}${vpsSection}`;
 }

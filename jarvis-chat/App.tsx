@@ -10,6 +10,7 @@ import ChatScreen from './src/screens/ChatScreen';
 import SpendingScreen from './src/screens/SpendingScreen';
 import SettingsScreen from './src/screens/SettingsScreen';
 import VoiceScreen from './src/screens/VoiceScreen';
+import FacilityScreen from './src/screens/FacilityScreen';
 
 const gruvbox = {
   bg0_h: '#1d2021',
@@ -55,6 +56,7 @@ export default function App() {
               if (route.name === 'Dashboard') iconName = 'grid';
               else if (route.name === 'Jarvis') iconName = 'chatbubble-ellipses';
               else if (route.name === 'Voice') iconName = 'mic';
+              else if (route.name === 'Facility') iconName = 'business';
               else if (route.name === 'Spending') iconName = 'wallet';
               else if (route.name === 'Settings') iconName = 'settings-sharp';
               return <Ionicons name={iconName} size={size} color={color} />;
@@ -85,6 +87,11 @@ export default function App() {
           <Tab.Screen
             name="Voice"
             component={VoiceScreen}
+            options={{ headerShown: false }}
+          />
+          <Tab.Screen
+            name="Facility"
+            component={FacilityScreen}
             options={{ headerShown: false }}
           />
           <Tab.Screen name="Spending" component={SpendingScreen} />

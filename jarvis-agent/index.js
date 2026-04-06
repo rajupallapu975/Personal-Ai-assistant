@@ -140,7 +140,7 @@ app.post('/conversations', auth, (req, res) => {
 
 // --- Text-to-Speech via Piper ---
 const PIPER_BIN = '/opt/piper/piper/piper';
-const PIPER_MODEL = '/opt/piper/voices/jarvis.onnx';
+const PIPER_MODEL = '/opt/piper/voices/jarvis-high.onnx';
 
 app.post('/tts', auth, (req, res) => {
   const { text } = req.body;

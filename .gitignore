@@ -1,5 +1,7 @@
 # Dependencies
 node_modules/
+backend/node_modules/
+jarvis-chat/node_modules/
 
 # Expo / React Native
 .expo/
@@ -12,10 +14,8 @@ web-build/
 *.mobileprovision
 *.orig.*
 
-# Android generated (rebuilt via `npx expo prebuild`)
+# Android / iOS generated
 jarvis-chat/android/
-
-# iOS generated
 jarvis-chat/ios/
 
 # Build outputs
@@ -27,6 +27,8 @@ jarvis-chat/android/app/build/
 .env
 .env.local
 .env.production
+backend/.env
+backend/.env.local
 jarvis-chat/.env
 jarvis-chat/.env.local
 

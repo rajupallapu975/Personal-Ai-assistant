@@ -22,10 +22,16 @@
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
-      "package": "com.anonymous.jarvischat",
-      "usesCleartextTraffic": true
+      "package": "com.anonymous.jarvischat"
     },
     "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow Jarvis to access your microphone for voice commands.",
+          "speechRecognitionPermission": "Allow Jarvis to recognize your speech for voice conversations."
+        }
+      ],
       "./plugins/withCleartextTraffic"
     ],
     "web": {

@@ -1,4 +1,4 @@
-# Jarvis — AI Personal Assistant
+# Personal AI Assistant
 
 A cross-platform AI-powered personal assistant built with **React Native (Expo)** in JavaScript and a modular **Node.js + Express.js + Mongoose (MongoDB Atlas)** backend.
 
@@ -6,8 +6,8 @@ A cross-platform AI-powered personal assistant built with **React Native (Expo)*
 
 ```text
 personal ai/
-├── backend/         # Node.js + Express.js + Mongoose REST API & AI integration
-└── jarvis-chat/     # Cross-platform React Native (Expo) JavaScript mobile & web app
+├── backend/      # Node.js + Express.js + Mongoose REST API & AI integration
+└── frontend/     # Cross-platform React Native (Expo) JavaScript mobile & web app
 ```
 
 ---
@@ -46,7 +46,7 @@ personal ai/
 
 ---
 
-## Mobile App (`jarvis-chat/`)
+## Frontend (`frontend/`)
 
 Built with React Native, Expo SDK 54, JavaScript, React Navigation, and Axios (`src/services/api.js`).
 
@@ -62,7 +62,7 @@ Built with React Native, Expo SDK 54, JavaScript, React Navigation, and Axios (`
 
 1. Copy `.env.example` to `.env`:
    ```bash
-   cd jarvis-chat
+   cd frontend
    cp .env.example .env
    ```
 2. Set `EXPO_PUBLIC_BACKEND_URL` in `.env` (or configure it directly in the **Settings** tab).

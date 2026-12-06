@@ -198,7 +198,7 @@ export default function TasksScreen() {
 
       {tasks.length === 0 ? (
         <Text style={styles.emptyText}>
-          No tasks found. Add one above or ask Jarvis in Chat/Voice!
+          No tasks found. Add one above or ask Personal AI in Chat/Voice!
         </Text>
       ) : (
         tasks.map((task) => {

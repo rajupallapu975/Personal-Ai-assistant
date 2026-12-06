@@ -8,7 +8,7 @@ async function startServer() {
 
   const app = createApp();
   const server = app.listen(env.port, '0.0.0.0', () => {
-    console.log(`[server] Jarvis backend listening on http://0.0.0.0:${env.port} (${env.nodeEnv})`);
+    console.log(`[server] Personal AI backend listening on http://0.0.0.0:${env.port} (${env.nodeEnv})`);
   });
 
   const shutdown = async (signal) => {

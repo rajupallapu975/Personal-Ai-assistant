@@ -1,7 +1,7 @@
 {
-  "name": "jarvis-backend",
+  "name": "personal-ai-backend",
   "version": "1.0.0",
-  "description": "Cross-platform Express.js + Mongoose backend for the Jarvis AI Personal Assistant",
+  "description": "Cross-platform Express.js + Mongoose backend for the Personal AI Assistant",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",

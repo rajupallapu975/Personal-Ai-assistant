@@ -11,7 +11,7 @@ const preferenceSchema = new mongoose.Schema(
       type: String,
       trim: true,
       maxlength: 60,
-      default: 'Jarvis',
+      default: 'Personal AI',
     },
     userName: {
       type: String,

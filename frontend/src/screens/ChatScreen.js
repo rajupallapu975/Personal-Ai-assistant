@@ -361,7 +361,7 @@ export default function ChatScreen({ route, navigation }) {
               <View style={styles.emptyIconWrap}>
                 <Ionicons name="sparkles" size={48} color={gruvbox.aqua} />
               </View>
-              <Text style={styles.emptyTitle}>Jarvis</Text>
+              <Text style={styles.emptyTitle}>Personal AI</Text>
               <Text style={styles.emptySubtitle}>
                 Ask questions or tell me to create, complete, or update your tasks.
               </Text>

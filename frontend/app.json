@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Jarvis",
-    "slug": "jarvis-chat",
+    "name": "Personal AI",
+    "slug": "personal-ai",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -22,14 +22,14 @@
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
-      "package": "com.anonymous.jarvischat"
+      "package": "com.personalai.app"
     },
     "plugins": [
       [
         "expo-speech-recognition",
         {
-          "microphonePermission": "Allow Jarvis to access your microphone for voice commands.",
-          "speechRecognitionPermission": "Allow Jarvis to recognize your speech for voice conversations."
+          "microphonePermission": "Allow Personal AI to access your microphone for voice commands.",
+          "speechRecognitionPermission": "Allow Personal AI to recognize your speech for voice conversations."
         }
       ],
       "./plugins/withCleartextTraffic"

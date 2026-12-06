@@ -25,7 +25,7 @@ export default function ChatInput({ onSend, isLoading, onStop }) {
           style={styles.input}
           value={text}
           onChangeText={setText}
-          placeholder="Message Jarvis..."
+          placeholder="Message Personal AI..."
           placeholderTextColor={gruvbox.bg4}
           multiline
           maxLength={8000}

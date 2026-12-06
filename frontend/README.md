@@ -1,6 +1,6 @@
-# Jarvis Mobile App (`jarvis-chat`)
+# Personal AI Mobile App (`frontend`)
 
-Cross-platform React Native (Expo, JavaScript) client for the Jarvis AI Personal Assistant.
+Cross-platform React Native (Expo, JavaScript) client for the Personal AI Assistant.
 
 ## Features
 
@@ -13,10 +13,10 @@ Cross-platform React Native (Expo, JavaScript) client for the Jarvis AI Personal
 ## Setup
 
 ```bash
-cd jarvis-chat
+cd frontend
 cp .env.example .env
 npm install
 npx expo start
 ```
 
-Set `EXPO_PUBLIC_BACKEND_URL` in `.env` (or configure your backend URL directly inside the **Settings** tab). Never place `MONGODB_URI` or `LLM_API_KEY` in the mobile app.
+Set `EXPO_PUBLIC_BACKEND_URL` in `.env` (or configure your backend URL directly inside the **Settings** tab). Never place `MONGODB_URI` or `LLM_API_KEY` in the frontend app.

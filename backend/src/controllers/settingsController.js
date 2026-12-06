@@ -6,7 +6,7 @@ const { getDatabaseStatus, isDatabaseConnected } = require('../config/database')
 const { asyncHandler } = require('../middleware/errorMiddleware');
 
 const DEFAULT_PREFERENCES = {
-  assistantName: 'Jarvis',
+  assistantName: 'Personal AI',
   userName: 'User',
   preferredModel: '',
 };
@@ -17,7 +17,7 @@ const getHealth = (_req, res) => {
 
   res.json({
     status: 'ok',
-    service: 'jarvis-backend',
+    service: 'personal-ai-backend',
     database,
     llmConfigured: !isPlaceholder(env.llmApiKey),
     defaultModel: env.llmDefaultModel,

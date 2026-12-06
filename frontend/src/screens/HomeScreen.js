@@ -21,7 +21,7 @@ export default function HomeScreen({ navigation }) {
   const [health, setHealth] = useState(null);
   const [summary, setSummary] = useState({
     databaseConnected: false,
-    preferences: { assistantName: 'Jarvis', userName: 'User', preferredModel: '' },
+    preferences: { assistantName: 'Personal AI', userName: 'User', preferredModel: '' },
     recentConversations: [],
     pendingTasks: [],
     stats: { pendingCount: 0, completedCount: 0, conversationCount: 0 },
@@ -73,7 +73,7 @@ export default function HomeScreen({ navigation }) {
       <View style={styles.heroCard}>
         <View style={styles.heroBadge}>
           <Ionicons name="sparkles" size={16} color={gruvbox.aqua} />
-          <Text style={styles.heroBadgeText}>{summary.preferences?.assistantName || 'Jarvis'}</Text>
+          <Text style={styles.heroBadgeText}>{summary.preferences?.assistantName || 'Personal AI'}</Text>
         </View>
         <Text style={styles.welcomeTitle}>
           Hello, {summary.preferences?.userName || 'User'}
@@ -158,7 +158,7 @@ export default function HomeScreen({ navigation }) {
           <View style={styles.emptyCard}>
             <Text style={styles.emptyText}>
               {dbConnected
-                ? 'No pending tasks. Create one in Tasks or ask Jarvis in Chat.'
+                ? 'No pending tasks. Create one in Tasks or ask Personal AI in Chat.'
                 : 'Connect MongoDB Atlas in backend/.env to sync tasks.'}
             </Text>
           </View>
@@ -201,7 +201,7 @@ export default function HomeScreen({ navigation }) {
           <View style={styles.emptyCard}>
             <Text style={styles.emptyText}>
               {dbConnected
-                ? 'No conversations yet. Start chatting with Jarvis!'
+                ? 'No conversations yet. Start chatting with Personal AI!'
                 : 'Recent conversations will appear once MongoDB is connected.'}
             </Text>
           </View>

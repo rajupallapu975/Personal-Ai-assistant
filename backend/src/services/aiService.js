@@ -6,7 +6,7 @@ const VALID_PRIORITIES = new Set(['low', 'medium', 'high']);
 const VALID_STATUSES = new Set(['pending', 'in_progress', 'completed']);
 
 function buildSystemPrompt({ tasks = [], preferences = {} } = {}) {
-  const assistantName = preferences.assistantName || 'Jarvis';
+  const assistantName = preferences.assistantName || 'Personal AI';
   const userName = preferences.userName || 'User';
   const today = new Date().toISOString().split('T')[0];
 

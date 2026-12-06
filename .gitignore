@@ -1,7 +1,7 @@
 # Dependencies
 node_modules/
 backend/node_modules/
-jarvis-chat/node_modules/
+frontend/node_modules/
 
 # Expo / React Native
 .expo/
@@ -15,11 +15,10 @@ web-build/
 *.orig.*
 
 # Android / iOS generated
-jarvis-chat/android/
-jarvis-chat/ios/
+frontend/android/
+frontend/ios/
 
 # Build outputs
-jarvis-chat/android/app/build/
 *.apk
 *.aab
 
@@ -29,11 +28,8 @@ jarvis-chat/android/app/build/
 .env.production
 backend/.env
 backend/.env.local
-jarvis-chat/.env
-jarvis-chat/.env.local
-
-# Sensitive scratch files
-asdasd.txt
+frontend/.env
+frontend/.env.local
 
 # OS
 .DS_Store
@@ -48,6 +44,3 @@ Thumbs.db
 # Logs
 *.log
 npm-debug.log*
-
-# Misc
-.windsurf/

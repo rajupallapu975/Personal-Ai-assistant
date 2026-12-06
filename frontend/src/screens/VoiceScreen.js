@@ -251,7 +251,7 @@ export default function VoiceScreen() {
 
       <View style={styles.overlay}>
         <View style={styles.topSection}>
-          <Text style={styles.jarvisTitle}>JARVIS</Text>
+          <Text style={styles.assistantTitle}>PERSONAL AI</Text>
           <Text style={styles.statusText}>{statusText}</Text>
         </View>
 
@@ -351,7 +351,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingTop: 72,
   },
-  jarvisTitle: {
+  assistantTitle: {
     fontSize: 16,
     fontWeight: '800',
     color: gruvbox.aqua,

@@ -66,7 +66,7 @@ test('Task CRUD, Chat, Conversations, and Settings work end-to-end with mocked M
   const tasks = [];
   const conversations = [];
   const messages = [];
-  let prefs = { key: 'default', assistantName: 'Jarvis', userName: 'User', preferredModel: '' };
+  let prefs = { key: 'default', assistantName: 'Personal AI', userName: 'User', preferredModel: '' };
 
   const wrapQuery = (rows) => ({
     sort() {
@@ -199,7 +199,7 @@ test('Task CRUD, Chat, Conversations, and Settings work end-to-end with mocked M
     const settingsRes = await fetch(`${baseUrl}/api/settings`, {
       method: 'PUT',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ userName: 'Jordan', assistantName: 'Jarvis' }),
+      body: JSON.stringify({ userName: 'Jordan', assistantName: 'Personal AI' }),
     });
     assert.equal(settingsRes.status, 200);
     const homeRes = await fetch(`${baseUrl}/api/home`);

@@ -1,9 +1,9 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const KEYS = {
-  backendUrl: '@jarvis_backend_url',
-  selectedModel: '@jarvis_selected_model',
-  preferences: '@jarvis_preferences',
+  backendUrl: '@personal_ai_backend_url',
+  selectedModel: '@personal_ai_selected_model',
+  preferences: '@personal_ai_preferences',
 };
 
 const ENV_BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
@@ -46,12 +46,12 @@ export async function setSelectedModel(modelId) {
 export async function getCachedPreferences() {
   const raw = await AsyncStorage.getItem(KEYS.preferences);
   if (!raw) {
-    return { assistantName: 'Jarvis', userName: 'User', preferredModel: '' };
+    return { assistantName: 'Personal AI', userName: 'User', preferredModel: '' };
   }
   try {
     return JSON.parse(raw);
   } catch {
-    return { assistantName: 'Jarvis', userName: 'User', preferredModel: '' };
+    return { assistantName: 'Personal AI', userName: 'User', preferredModel: '' };
   }
 }
 

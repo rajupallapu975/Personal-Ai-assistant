@@ -26,7 +26,7 @@ import { showNotice } from '../utils/platform';
 export default function SettingsScreen() {
   const [backendUrlInput, setBackendUrlInput] = useState('');
   const [userName, setUserName] = useState('User');
-  const [assistantName, setAssistantName] = useState('Jarvis');
+  const [assistantName, setAssistantName] = useState('Personal AI');
   const [preferredModel, setPreferredModel] = useState('');
 
   const [testing, setTesting] = useState(false);
@@ -41,7 +41,7 @@ export default function SettingsScreen() {
     ]);
     setBackendUrlInput(url);
     setUserName(cachedPrefs.userName || 'User');
-    setAssistantName(cachedPrefs.assistantName || 'Jarvis');
+    setAssistantName(cachedPrefs.assistantName || 'Personal AI');
     setPreferredModel(cachedPrefs.preferredModel || '');
 
     if (url) {
@@ -49,7 +49,7 @@ export default function SettingsScreen() {
         const data = await getSettings();
         if (data?.preferences) {
           setUserName(data.preferences.userName || 'User');
-          setAssistantName(data.preferences.assistantName || 'Jarvis');
+          setAssistantName(data.preferences.assistantName || 'Personal AI');
           setPreferredModel(data.preferences.preferredModel || '');
           await setCachedPreferences(data.preferences);
         }
@@ -94,7 +94,7 @@ export default function SettingsScreen() {
   const handleSavePreferences = async () => {
     const payload = {
       userName: userName.trim() || 'User',
-      assistantName: assistantName.trim() || 'Jarvis',
+      assistantName: assistantName.trim() || 'Personal AI',
       preferredModel: preferredModel.trim(),
     };
     setSavingPrefs(true);
@@ -196,7 +196,7 @@ export default function SettingsScreen() {
           <Text style={styles.sectionTitle}>Assistant Profile</Text>
         </View>
         <Text style={styles.sectionDesc}>
-          Personalize how Jarvis addresses you and which model it defaults to (no login required).
+          Personalize how your assistant addresses you and which model it defaults to (no login required).
         </Text>
 
         <Text style={styles.label}>Your Name</Text>
@@ -213,7 +213,7 @@ export default function SettingsScreen() {
           style={styles.input}
           value={assistantName}
           onChangeText={setAssistantName}
-          placeholder="Jarvis"
+          placeholder="Personal AI"
           placeholderTextColor={gruvbox.bg4}
         />
 
